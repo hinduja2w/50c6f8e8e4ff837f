@@ -1,0 +1,62 @@
+[Script Info]
+Title: English (US)
+ScaledBorderAndShadow: yes
+Original Script: kodansha  [http://www.crunchyroll.com/user/kodansha]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78171718,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78171718,-1,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78171718,-1,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: Top Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78171718,-1,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: Flashback,Trebuchet MS,24,&H00D9D9DB,&H000000FF,&H002E2E2F,&H78171718,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Flashback Italics,Trebuchet MS,24,&H00D9D9DB,&H000000FF,&H002E2E2F,&H78171718,-1,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: Flashback Top,Trebuchet MS,24,&H00D9D9DB,&H000000FF,&H002E2E2F,&H78171718,-1,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: Top Italics Lowered,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H78171718,-1,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0035,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:02:07.95,0:02:09.74,Default,Sign,0000,0000,0000,,{\fad(200,0)\blur5\t(0,310,\blur0.3)\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFFFFFF&\t(560,561,\c&H6000E6&)\t(580,1000,\c&H0100D1&)\pos(320,345)}MF Ghost
+Dialogue: 0,0:03:15.80,0:03:16.40,Default,Sign,0000,0000,0000,,{\fad(200,300)\bord0\alpha&H20&\fax-0.02\fscy30\fscx150\shad0\b1\fnArial\blur6\p1\c&H001FFF&\pos(532.667,303.333)}m 0 0 l 100 0 100 100 0 100{\p0}
+Dialogue: 1,0:03:15.80,0:03:20.18,Default,Sign,0000,0000,0000,,{\fad(330,300)\bord0.5\shad1.5\b1\fnArial\blur0.3\fax-0.15\3c&H5B5B5B&\t(4050,4620,\blur5)\pos(531.667,301.333)}Updates
+Dialogue: 0,0:08:08.14,0:08:10.89,Default,Sign,0000,0000,0000,,{\an1\shad0\bord4\fax-0.89\fscy150\fs26\frz354.6\c&HF8EDE8&\3c&HC6988D&\pos(242.667,65.334)}Employment
+Dialogue: 0,0:08:08.14,0:08:10.89,Default,Sign,0000,0000,0000,,{\an1\shad0\bord4\fax-0.79\fay0.15\fscy150\fs26\frz354.6\c&HF8EDE8&\3c&HC6988D&\pos(385.333,80)}History Sheet
+Dialogue: 0,0:08:17.48,0:08:20.94,Default,Sign,0000,0000,0000,,{\bord0\shad0\blur0.3\fsp5\fnVerdana\fs22\c&H4A443A&\pos(324.667,208)\frz1.471}Ogata Automotive Lt{\fsp1}d.
+Dialogue: 0,0:08:28.41,0:08:32.25,Default,Sign,0000,0000,0000,,{\yshad3\bord0.5\4a&H00&\frz158\c&H0E0D2A&\3c&H3C4CAE&\4c&H3C4CAE&\pos(274.667,166.666)}Chocorooms
+Dialogue: 0,0:08:28.41,0:08:32.25,Default,Sign,0000,0000,0000,,{\yshad1.5\bord0.3\4a&H00&\fs9\fax0.14\c&H0E0D2A&\3c&H3C4CAE&\4c&H3C4CAE&\frz157.2\pos(324.666,269.334)}Chocorooms
+Dialogue: 0,0:11:42.85,0:11:45.81,Default,Sign,0000,0000,0000,,{\an3\bord1\shad0\fs10\fscx90\blur0.3\frx8\c&H415FDD&\frz355.1\pos(508.666,308.667)\3c&HDAF0EC&}1) Don't feed wild birds. (If you're \Ncarrying food, don't raise it high)\N2) Protect your head with a hat\N or a parasol
+Dialogue: 0,0:11:42.85,0:11:45.81,Default,Sign,0000,0000,0000,,{\an1\bord0\shad0\blur0.3\frx8\fs10\fax-0.04\pos(109.333,302)\frz355.5}Shonan Regional Center for Kanagawa \NPrefectural Government / City of Fujisawa
+Dialogue: 0,0:11:42.85,0:11:45.81,Default,Sign,0000,0000,0000,,{\an1\fnArial\bord0.4\fsp1\blur0.3\fax-0.04\shad2\fs18\3c&H6FB7B1&\4a&H00&\4c&H79B4DE&\c&H70F6F8&\frz353.5\frx8\pos(180.667,58)}Let's keep
+Dialogue: 0,0:11:42.85,0:11:45.81,Default,Sign,0000,0000,0000,,{\an1\fnArial\bord0.4\fsp1\blur0.3\fax-0.04\shad2\fs18\3c&H6FB7B1&\4a&H00&\4c&H79B4DE&\c&H70F6F8&\frz353.5\frx8\pos(306.667,73.333)}the
+Dialogue: 0,0:11:42.85,0:11:45.81,Default,Sign,0000,0000,0000,,{\an1\fnArial\bord0.4\fsp1\blur0.3\fax-0.04\shad2\fs18\3c&H6FB7B1&\4a&H00&\4c&H79B4DE&\c&H70F6F8&\frz353.5\frx8\pos(352,78.667)}coast clean.
+Dialogue: 0,0:11:42.85,0:11:45.81,Default,Sign,0000,0000,0000,,{\an8\fnVerdana\bord3\shad0\frx8\fax0.02\fs26\fscx80\pos(468,97.333)\3c&H1382D0&\c&H46FEF8&\frz353.7}Beware of\N\hswooping!
+Dialogue: 0,0:11:42.85,0:11:45.81,Default,Sign,0000,0000,0000,,{\an7\bord0\shad0\fs12\fscx90\frx8\blur0.3\c&H4C7881&\frz355.1\pos(225.999,174)}If they target your food, \Nthey'll come at you from behind.
+Dialogue: 0,0:11:42.85,0:11:45.81,Default,Sign,0000,0000,0000,,{\an7\bord0\shad0\fs12\fscx90\blur0.3\frx8\c&H4C7881&\frz355.1\pos(114,182.666)}With their sharp talons, \Nyou're likely to be injured.
+Dialogue: 0,0:11:42.85,0:11:45.81,Default,Sign,0000,0000,0000,,{\an7\bord0\shad0\fs10\fscx90\blur0.3\frx8\c&H415FDD&\frz355.1\pos(150,212.667)}Please keep an eye out
+Dialogue: 0,0:11:42.85,0:11:45.81,Default,Sign,0000,0000,0000,,{\an3\bord1\3c&HDAF0EC&\shad0\fs12\frx8\fscx90\blur0.3\c&H415FDD&\frz355.1\pos(486.667,262.667)}For your safety:
+Dialogue: 0,0:12:36.99,0:12:37.32,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(-140,218,200,218)}MF Ghost
+Dialogue: 0,0:12:37.32,0:12:37.53,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(200,218,340,218)}MF Ghost
+Dialogue: 0,0:12:37.53,0:12:37.74,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(340,218,420,218)}MF Ghost
+Dialogue: 0,0:12:37.74,0:12:38.74,Default,Sign,0000,0000,0000,,{\fad(0,300)\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(420,218,440,218,0,200)}MF Ghost
+Dialogue: 1,0:12:38.53,0:12:41.04,Default,Sign,0000,0000,0000,,{\fad(530,0)\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&H0100D1&\pos(440,218)}MF Ghost
+Dialogue: 0,0:12:42.08,0:12:42.41,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(-140,218,200,218)}MF Ghost
+Dialogue: 0,0:12:42.41,0:12:42.62,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(200,218,340,218)}MF Ghost
+Dialogue: 0,0:12:42.62,0:12:42.83,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(340,218,420,218)}MF Ghost
+Dialogue: 0,0:12:42.83,0:12:46.04,Default,Sign,0000,0000,0000,,{\fax-0.2\bord0\fnImpact\shad0\fs90\b1\c&HFCFFFC&\move(420,218,440,218,0,200)}MF Ghost
+Dialogue: 0,0:13:44.68,0:13:47.64,Default,Sign,0000,0000,0000,,{\fnTimes New Roman\blur0.3\an8\fs15\shad0\frz342.6\pos(271.334,146.666)\c&H484D4B&\3c&H1B2628&}Main Gate
+Dialogue: 0,0:13:52.40,0:13:55.90,Default,Sign,0000,0000,0000,,{\fnTimes New Roman\an7\fs6.5\blur0.3\bord2\shad0\c&H181903&\3c&HD8D2B3&\pos(12,194.667)\frx2\fry20}In the same way that a caterpillar\N becomes a butterfly, \Nso too must I change
+Dialogue: 0,0:14:05.12,0:14:08.33,Default,Sign,0000,0000,0000,,{\fnTimes New Roman\bord0\shad0\blur0.3\fsp4\fay-0.022\fs14\pos(486,312)\c&H59524F&}Kamakura Station
+Dialogue: 0,0:14:46.66,0:14:50.62,Default,Sign,0000,0000,0000,,{\pos(266.667,162.667)\fscx80\fax0.22\fs30\fnTimes New Roman\bord0.4\xshad-2\yshad2\blur0.3\3c&H97919B&\4c&H616162&\frz348.7}Kamakura Komachi-dori Street
+
